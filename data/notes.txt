@@ -1,0 +1,4 @@
+Recursion is a function calling itself.
+A base case is required to stop recursion.
+Without a base case, stack overflow occurs.
+Recursion uses the call stack.
